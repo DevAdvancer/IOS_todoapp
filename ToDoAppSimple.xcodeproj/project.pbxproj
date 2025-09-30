@@ -24,25 +24,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		8FFA0D792E8A558E000A109B /* AgendaTaker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AgendaTaker.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		8FFA0D862E8A5590000A109B /* AgendaTakerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AgendaTakerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		8FFA0D902E8A5590000A109B /* AgendaTakerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AgendaTakerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FFA0D792E8A558E000A109B /* ToDoAppSimple.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDoAppSimple.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FFA0D862E8A5590000A109B /* ToDoAppSimpleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ToDoAppSimpleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FFA0D902E8A5590000A109B /* ToDoAppSimpleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ToDoAppSimpleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		8FFA0D7B2E8A558E000A109B /* AgendaTaker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = AgendaTaker;
-			sourceTree = "<group>";
-		};
-		8FFA0D892E8A5590000A109B /* AgendaTakerTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = AgendaTakerTests;
-			sourceTree = "<group>";
-		};
-		8FFA0D932E8A5590000A109B /* AgendaTakerUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = AgendaTakerUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -76,8 +66,6 @@
 			isa = PBXGroup;
 			children = (
 				8FFA0D7B2E8A558E000A109B /* AgendaTaker */,
-				8FFA0D892E8A5590000A109B /* AgendaTakerTests */,
-				8FFA0D932E8A5590000A109B /* AgendaTakerUITests */,
 				8FFA0D7A2E8A558E000A109B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,9 +73,9 @@
 		8FFA0D7A2E8A558E000A109B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8FFA0D792E8A558E000A109B /* AgendaTaker.app */,
-				8FFA0D862E8A5590000A109B /* AgendaTakerTests.xctest */,
-				8FFA0D902E8A5590000A109B /* AgendaTakerUITests.xctest */,
+				8FFA0D792E8A558E000A109B /* ToDoAppSimple.app */,
+				8FFA0D862E8A5590000A109B /* ToDoAppSimpleTests.xctest */,
+				8FFA0D902E8A5590000A109B /* ToDoAppSimpleUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +83,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		8FFA0D782E8A558E000A109B /* AgendaTaker */ = {
+		8FFA0D782E8A558E000A109B /* ToDoAppSimple */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8FFA0D9A2E8A5590000A109B /* Build configuration list for PBXNativeTarget "AgendaTaker" */;
+			buildConfigurationList = 8FFA0D9A2E8A5590000A109B /* Build configuration list for PBXNativeTarget "ToDoAppSimple" */;
 			buildPhases = (
 				8FFA0D752E8A558E000A109B /* Sources */,
 				8FFA0D762E8A558E000A109B /* Frameworks */,
@@ -110,16 +98,16 @@
 			fileSystemSynchronizedGroups = (
 				8FFA0D7B2E8A558E000A109B /* AgendaTaker */,
 			);
-			name = AgendaTaker;
+			name = ToDoAppSimple;
 			packageProductDependencies = (
 			);
 			productName = AgendaTaker;
-			productReference = 8FFA0D792E8A558E000A109B /* AgendaTaker.app */;
+			productReference = 8FFA0D792E8A558E000A109B /* ToDoAppSimple.app */;
 			productType = "com.apple.product-type.application";
 		};
-		8FFA0D852E8A5590000A109B /* AgendaTakerTests */ = {
+		8FFA0D852E8A5590000A109B /* ToDoAppSimpleTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8FFA0D9D2E8A5590000A109B /* Build configuration list for PBXNativeTarget "AgendaTakerTests" */;
+			buildConfigurationList = 8FFA0D9D2E8A5590000A109B /* Build configuration list for PBXNativeTarget "ToDoAppSimpleTests" */;
 			buildPhases = (
 				8FFA0D822E8A5590000A109B /* Sources */,
 				8FFA0D832E8A5590000A109B /* Frameworks */,
@@ -130,19 +118,16 @@
 			dependencies = (
 				8FFA0D882E8A5590000A109B /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				8FFA0D892E8A5590000A109B /* AgendaTakerTests */,
-			);
-			name = AgendaTakerTests;
+			name = ToDoAppSimpleTests;
 			packageProductDependencies = (
 			);
 			productName = AgendaTakerTests;
-			productReference = 8FFA0D862E8A5590000A109B /* AgendaTakerTests.xctest */;
+			productReference = 8FFA0D862E8A5590000A109B /* ToDoAppSimpleTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		8FFA0D8F2E8A5590000A109B /* AgendaTakerUITests */ = {
+		8FFA0D8F2E8A5590000A109B /* ToDoAppSimpleUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8FFA0DA02E8A5590000A109B /* Build configuration list for PBXNativeTarget "AgendaTakerUITests" */;
+			buildConfigurationList = 8FFA0DA02E8A5590000A109B /* Build configuration list for PBXNativeTarget "ToDoAppSimpleUITests" */;
 			buildPhases = (
 				8FFA0D8C2E8A5590000A109B /* Sources */,
 				8FFA0D8D2E8A5590000A109B /* Frameworks */,
@@ -153,14 +138,11 @@
 			dependencies = (
 				8FFA0D922E8A5590000A109B /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				8FFA0D932E8A5590000A109B /* AgendaTakerUITests */,
-			);
-			name = AgendaTakerUITests;
+			name = ToDoAppSimpleUITests;
 			packageProductDependencies = (
 			);
 			productName = AgendaTakerUITests;
-			productReference = 8FFA0D902E8A5590000A109B /* AgendaTakerUITests.xctest */;
+			productReference = 8FFA0D902E8A5590000A109B /* ToDoAppSimpleUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +168,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 8FFA0D742E8A558E000A109B /* Build configuration list for PBXProject "AgendaTaker" */;
+			buildConfigurationList = 8FFA0D742E8A558E000A109B /* Build configuration list for PBXProject "ToDoAppSimple" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +182,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				8FFA0D782E8A558E000A109B /* AgendaTaker */,
-				8FFA0D852E8A5590000A109B /* AgendaTakerTests */,
-				8FFA0D8F2E8A5590000A109B /* AgendaTakerUITests */,
+				8FFA0D782E8A558E000A109B /* ToDoAppSimple */,
+				8FFA0D852E8A5590000A109B /* ToDoAppSimpleTests */,
+				8FFA0D8F2E8A5590000A109B /* ToDoAppSimpleUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +240,12 @@
 /* Begin PBXTargetDependency section */
 		8FFA0D882E8A5590000A109B /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 8FFA0D782E8A558E000A109B /* AgendaTaker */;
+			target = 8FFA0D782E8A558E000A109B /* ToDoAppSimple */;
 			targetProxy = 8FFA0D872E8A5590000A109B /* PBXContainerItemProxy */;
 		};
 		8FFA0D922E8A5590000A109B /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 8FFA0D782E8A558E000A109B /* AgendaTaker */;
+			target = 8FFA0D782E8A558E000A109B /* ToDoAppSimple */;
 			targetProxy = 8FFA0D912E8A5590000A109B /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -400,7 +382,17 @@
 				DEVELOPMENT_TEAM = YTCF75HVJU;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -409,7 +401,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = AbhirupKumar.AgendaTaker;
+				PRODUCT_BUNDLE_IDENTIFIER = AbhirupKumar.ToDoAppSimple;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -432,7 +424,17 @@
 				DEVELOPMENT_TEAM = YTCF75HVJU;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -441,7 +443,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = AbhirupKumar.AgendaTaker;
+				PRODUCT_BUNDLE_IDENTIFIER = AbhirupKumar.ToDoAppSimple;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -470,7 +472,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AgendaTaker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AgendaTaker";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ToDoAppSimple.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ToDoAppSimple";
 			};
 			name = Debug;
 		};
@@ -491,7 +493,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AgendaTaker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AgendaTaker";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ToDoAppSimple.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ToDoAppSimple";
 			};
 			name = Release;
 		};
@@ -536,7 +538,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		8FFA0D742E8A558E000A109B /* Build configuration list for PBXProject "AgendaTaker" */ = {
+		8FFA0D742E8A558E000A109B /* Build configuration list for PBXProject "ToDoAppSimple" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8FFA0D982E8A5590000A109B /* Debug */,
@@ -545,7 +547,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8FFA0D9A2E8A5590000A109B /* Build configuration list for PBXNativeTarget "AgendaTaker" */ = {
+		8FFA0D9A2E8A5590000A109B /* Build configuration list for PBXNativeTarget "ToDoAppSimple" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8FFA0D9B2E8A5590000A109B /* Debug */,
@@ -554,7 +556,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8FFA0D9D2E8A5590000A109B /* Build configuration list for PBXNativeTarget "AgendaTakerTests" */ = {
+		8FFA0D9D2E8A5590000A109B /* Build configuration list for PBXNativeTarget "ToDoAppSimpleTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8FFA0D9E2E8A5590000A109B /* Debug */,
@@ -563,7 +565,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8FFA0DA02E8A5590000A109B /* Build configuration list for PBXNativeTarget "AgendaTakerUITests" */ = {
+		8FFA0DA02E8A5590000A109B /* Build configuration list for PBXNativeTarget "ToDoAppSimpleUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8FFA0DA12E8A5590000A109B /* Debug */,

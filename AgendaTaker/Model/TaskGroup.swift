@@ -9,7 +9,7 @@ import Foundation
 
 struct TaskGroup: Identifiable, Hashable {
     let id = UUID()
-    let title: String
+    var title: String
     let creationDate: Date
     var tasks: [Task]
     

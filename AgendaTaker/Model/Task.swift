@@ -9,7 +9,7 @@ import Foundation
 
 struct Task: Identifiable, Hashable {
     let id = UUID()
-    let title: String
+    var title: String
     var isCompleted: Bool
     var dueDate: Date
     var details: String?
