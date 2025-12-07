@@ -6,40 +6,109 @@
 //
 
 import Foundation
+import SwiftUI
 
-struct Task: Identifiable, Hashable {
-    let id = UUID()
+struct Task: Identifiable, Hashable, Codable {
+    var id = UUID()
     var title: String
     var isCompleted: Bool
     var dueDate: Date
     var details: String?
+    var priority: Priority
+    var createdDate: Date
     
-    init (title: String, isCompleted: Bool = false, dueDate: Date = Date(), details: String? = nil) {
+    enum Priority: String, CaseIterable, Codable {
+        case low = "Low"
+        case normal = "Normal"
+        case high = "High"
+        case urgent = "Urgent"
+        
+        var color: Color {
+            switch self {
+            case .low: return .green
+            case .normal: return .blue
+            case .high: return .orange
+            case .urgent: return .red
+            }
+        }
+        
+        var systemImage: String {
+            switch self {
+            case .low: return "arrow.down.circle"
+            case .normal: return "minus.circle"
+            case .high: return "arrow.up.circle"
+            case .urgent: return "exclamationmark.circle"
+            }
+        }
+    }
+    
+    init(title: String, isCompleted: Bool = false, dueDate: Date = Date(), details: String? = nil, priority: Priority = .normal) {
         self.title = title
         self.isCompleted = isCompleted
         self.dueDate = dueDate
         self.details = details
+        self.priority = priority
+        self.createdDate = Date()
     }
     
-    static func example() -> Task {
-        Task(title: "Learn Swift Coding", dueDate: Calendar.current.date(byAdding: .day,value: 2, to: Date())!)
+    var isOverdue: Bool {
+        !isCompleted && dueDate < Date()
     }
     
-    static func exmaples() -> [Task] {
-        [
-            Task(title: "Here's to the crazy ones"),
-            Task(title: "the misfits, the rebels, the troublemakers", isCompleted: true),
-            Task(title: "the round pegs in the square holes...", dueDate: Calendar.current.date(byAdding: .day, value: 1, to: Date())!),
-            Task(title: "the ones who see things differently they're not fond of rules..."),
-            Task(title: "You can quote them, disagree with them, glorify or vilify them"),
-            Task(title: "but the only thing you can't do is ignore them because they change things..."),
-            Task(title: "they push the human race forward", isCompleted: true, dueDate: Calendar.current.date(byAdding: .day, value: 4, to: Date())!),
-            Task(title: "and while some may see them as the crazy ones"),
-            Task(title: "we see genius", isCompleted: true, dueDate: Calendar.current.date(byAdding: .day, value: 2, to: Date())!),
-            Task(title: "because the ones who are crazy enough to think that they can change the world"),
-            Task(title: "are the ones who do.")
-        ]
+    var isDueToday: Bool {
+        Calendar.current.isDate(dueDate, inSameDayAs: Date())
     }
 }
 
+// MARK: - Task Extensions for Filtering and Sorting
+extension Array where Element == Task {
+    func sortedByPriority() -> [Task] {
+        self.sorted { lhs, rhs in
+            if lhs.isCompleted != rhs.isCompleted {
+                return !lhs.isCompleted // Incomplete tasks first
+            }
+            
+            let priorityOrder: [Task.Priority] = [.urgent, .high, .normal, .low]
+            let lhsIndex = priorityOrder.firstIndex(of: lhs.priority) ?? priorityOrder.count
+            let rhsIndex = priorityOrder.firstIndex(of: rhs.priority) ?? priorityOrder.count
+            
+            return lhsIndex < rhsIndex
+        }
+    }
+    
+    func sortedByDueDate() -> [Task] {
+        self.sorted { lhs, rhs in
+            if lhs.isCompleted != rhs.isCompleted {
+                return !lhs.isCompleted
+            }
+            return lhs.dueDate < rhs.dueDate
+        }
+    }
+    
+    var overdueTasks: [Task] {
+        self.filter { $0.isOverdue }
+    }
+    
+    var todayTasks: [Task] {
+        self.filter { $0.isDueToday }
+    }
+    
+    var upcomingTasks: [Task] {
+        self.filter { !$0.isCompleted && $0.dueDate > Date() }
+    }
+    
+    var completedTasks: [Task] {
+        self.filter { $0.isCompleted }
+    }
+}
 
+// MARK: - Task Examples (to be removed for fresh start)
+extension Task {
+    static func example() -> Task {
+        Task(title: "Sample Task", priority: .normal)
+    }
+    
+    static func exmaples() -> [Task] {
+        []
+    }
+}
